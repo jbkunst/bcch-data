@@ -121,7 +121,7 @@ format_indicator_period <- function(date, period_type) {
   )
 }
 
-derived_source <- "Cálculo bcch-data a partir de series del Banco Central de Chile"
+derived_source <- "Cálculo aestudio-data a partir de series del Banco Central de Chile"
 
 # Valida IDs, nombres y unidades editoriales antes de consultar la API.
 validate_official_series <- function(specs) {
@@ -296,7 +296,7 @@ if (any(!period_types %in% c("daily", "monthly", "quarterly", "rolling_quarter")
   cli::cli_abort("Every indicator needs a supported period_type.")
 }
 
-cli::cli_h1("Updating bcch-data")
+cli::cli_h1("Updating aestudio-data")
 cli::cli_alert_success(
   "Loaded {length(series_ids)} official and {length(derived_series_ids)} derived series from {.path config/series.yml}."
 )

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate a local or published bcch-data static API using only Python stdlib."""
+"""Validate a local or published aestudio-data static API using only Python stdlib."""
 
 from __future__ import annotations
 
@@ -27,7 +27,7 @@ class ApiSource:
         try:
             if self.remote:
                 url = urljoin(self.root, relative_path)
-                request = Request(url, headers={"User-Agent": "bcch-data-validator/1"})
+                request = Request(url, headers={"User-Agent": "aestudio-data-validator/1"})
                 with urlopen(request, timeout=30) as response:
                     return json.load(response)
             path = Path(self.root, relative_path)
@@ -174,7 +174,10 @@ def validate_series(
         require(series_id.startswith("BCCHDATA."), f"{series_id}: invalid derived ID")
         require(official is False, f"{series_id}: derived series marked official")
         require(
-            payload.get("source") == "Cálculo bcch-data a partir de series del Banco Central de Chile",
+            payload.get("source") in (
+                "Cálculo bcch-data a partir de series del Banco Central de Chile",
+                "Cálculo aestudio-data a partir de series del Banco Central de Chile",
+            ),
             f"{series_id}: bad derived source",
         )
         source_series = payload.get("source_series")
