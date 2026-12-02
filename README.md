@@ -12,7 +12,7 @@ La [Base de Datos Estadísticos (BDE)](https://si3.bcentral.cl/siete) del Banco 
 - consultar rápidamente una selección de indicadores económicos sin recorrer toda la BDE;
 - reutilizar series desde otras aplicaciones sin repetir la misma descarga desde la API del Banco Central.
 
-Un proceso automático descarga y valida los datos, los publica como JSON estáticos y los deja disponibles para el dashboard y otros consumidores. Esto separa la obtención de los datos de su consumo: aplicaciones como `bcch-studio` pueden usar directamente las historias publicadas y recurrir a la API del Banco Central sólo cuando una serie todavía no está disponible en `aestudio-data`.
+Un proceso automático descarga y valida los datos, los publica como JSON estáticos y los deja disponibles para el dashboard y otros consumidores. Esto separa la obtención de los datos de su consumo: aplicaciones como [AEStudio](https://github.com/jbkunst/aestudio) pueden usar directamente las historias publicadas y recurrir a la API del Banco Central sólo cuando una serie todavía no está disponible en `aestudio-data`.
 
 El flujo es deliberadamente pequeño. Las historias derivadas se calculan sólo
 desde series oficiales ya descargadas y nunca disparan consultas adicionales:
