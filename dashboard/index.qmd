@@ -99,7 +99,7 @@ make_chart <- function(
   visible <- data[data$date >= first_date, , drop = FALSE]
   latest <- tail(visible$value, 1L)
   plot_lines <- if (zero_line) {
-    list(list(value = 0, color = "#c6a15b", width = 1, zIndex = 2))
+    list(list(value = 0, color = "#b29ae8", width = 1, zIndex = 2))
   } else {
     list()
   }
@@ -196,7 +196,7 @@ make_chart <- function(
         fill = "transparent",
         stroke = "#d8dee7",
         style = list(color = "#53636d", fontSize = "10px"),
-        states = list(select = list(fill = "#eaf6fa", style = list(color = "#003b5c")))
+        states = list(select = list(fill = "#f0ecf8", style = list(color = "#164b9b")))
       ),
       buttons = list(
         list(type = "ytd", text = "YTD"),
@@ -208,13 +208,13 @@ make_chart <- function(
       enabled = TRUE,
       height = 24,
       maskFill = "rgba(0, 59, 92, 0.08)",
-      series = list(color = "#75bddb", lineWidth = 1)
+      series = list(color = "#8066af", lineWidth = 1)
     ) |>
     highcharter::hc_scrollbar(enabled = FALSE) |>
     highcharter::hc_legend(enabled = FALSE) |>
     highcharter::hc_exporting(enabled = FALSE) |>
     highcharter::hc_credits(enabled = FALSE) |>
-    highcharter::hc_colors("#003b5c")
+    highcharter::hc_colors("#164b9b")
 }
 ```
 

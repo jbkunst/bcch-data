@@ -1,16 +1,13 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@400;500;600&family=Newsreader:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
 
 :root {
-  --studio-blue: #003b5c;
-  --studio-gold: #c6a15b;
+  --studio-blue: #164b9b;
+  --studio-lavender: #b29ae8;
   --studio-ink: #17242d;
   --studio-muted: #53636d;
   --studio-paper: #f6f7f8;
   --studio-border: #d8dee7;
-  --studio-sky: #75bddb;
-  --studio-accent: #c6a15b;
-  --studio-editorial-font: "Newsreader", Georgia, serif;
-  --studio-heading-font: "IBM Plex Serif", Georgia, serif;
+  --studio-heading-font: "Alegreya Sans SC", "Segoe UI", sans-serif;
   --studio-technical-font: "IBM Plex Sans", "Segoe UI", sans-serif;
 }
 
@@ -18,7 +15,7 @@ body,
 .dashboard-page {
   color: var(--studio-ink);
   background: var(--studio-paper);
-  font-family: var(--studio-editorial-font);
+  font-family: var(--studio-technical-font);
 }
 
 .navbar {
@@ -41,12 +38,12 @@ body,
 .navbar .navbar-title,
 .navbar .nav-link,
 .navbar .quarto-dashboard-link {
-  color: #c8d3da !important;
+  color: #edf1fa !important;
 }
 
 .navbar .nav-link:hover,
 .navbar .quarto-dashboard-link:hover {
-  color: var(--studio-gold) !important;
+  color: var(--studio-lavender) !important;
 }
 
 .quarto-dashboard-links {
@@ -58,7 +55,7 @@ body,
   min-width: 0;
   overflow: hidden;
   margin-inline: 0 1rem;
-  color: #aebfc9;
+  color: #e0e7f6;
   font-family: var(--studio-technical-font);
   font-size: 0.75rem;
   cursor: pointer;
@@ -85,13 +82,13 @@ body,
 }
 
 .navbar-indicator strong {
-  color: #c8d3da;
+  color: #edf1fa;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
 .navbar-indicator small {
-  color: #9bafb9;
+  color: #d4def2;
 }
 
 .navbar-ticker:hover .navbar-ticker-track,
@@ -155,7 +152,7 @@ body,
 
 .studio-eyebrow {
   margin: 0 0 0.1rem;
-  color: var(--studio-gold);
+  color: var(--studio-lavender);
   font-family: var(--studio-technical-font);
   font-size: 0.72rem;
   font-weight: 600;
@@ -181,7 +178,7 @@ body,
 }
 
 .studio-hero small {
-  color: #aebfc9;
+  color: #e0e7f6;
   font-family: var(--studio-technical-font);
   font-size: 0.7rem;
 }
@@ -192,7 +189,6 @@ body,
   border-radius: 7px;
   background: #fff;
   box-shadow: none;
-  border-top: 3px solid var(--studio-accent);
 }
 
 .card-header {
@@ -259,7 +255,7 @@ body,
   padding: 0.65rem 0.7rem;
   pointer-events: none;
   border: 1px solid var(--studio-border);
-  border-left: 3px solid var(--studio-gold);
+  border-left: 3px solid var(--studio-lavender);
   border-radius: 6px;
   color: var(--studio-ink);
   background: rgba(255, 255, 255, 0.97);
